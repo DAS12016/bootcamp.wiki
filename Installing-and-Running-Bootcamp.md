@@ -19,7 +19,7 @@ or via ssh
 ### 3 Install dependencies
 On the project root there is a requirements.pip file. Make sure you install all the required dependencies before running Bootcamp
 
-    pip install -U -r requirements.pip
+    pip install -U -r requirements.txt
 
 **Note:** If you are having problems with Pillow installation please take a look on a detailed installation guide at: http://pillow.readthedocs.org/en/latest/installation.html
 
