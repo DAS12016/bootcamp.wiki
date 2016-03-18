@@ -36,7 +36,7 @@ As the project uses **[python-decouple][0]** you will need to create a file name
 
 ### 5 Syncdb
 
-    python manage.py syncdb
+    python manage.py migrate
 
 ### 6 Run
 
